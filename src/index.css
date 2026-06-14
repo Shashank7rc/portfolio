@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@plugin "daisyui";
+
+@layer components {
+  .social-icon {
+    @apply transition-transform duration-300 hover:scale-125 hover:-translate-y-1;
+  }
+  .social-icon1 {
+    @apply transition-transform duration-300 hover:scale-110 hover:-translate-y-1;
+  }
+}
